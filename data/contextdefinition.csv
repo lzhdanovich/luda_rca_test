@@ -1,0 +1,2 @@
+CanBeReferenceDefinition,ClonedFrom,ContextTtl,Description,DeveloperName,DisplayName,Guid,HasSystemTags,Id,InheritedFrom,InheritedFromVersion,Language,MasterLabel,Title
+false,ProductDiscoveryContext__stdctx,10,Context definition to map product discovery entities.,SalesforceCase,,767d1069-150b-45a4-853a-7682ad976777,false,11OD30000008OPuMAM,,,en_US,SalesforceCase,SalesforceCase

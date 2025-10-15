@@ -1,0 +1,9 @@
+CanonicalNodeId,ContextDefinitionVersionId,Description,DisplayName,Guid,Id,InheritedFrom,IsTransposable,Title
+,7019d891-cb45-468c-870f-5c2b5619f3e5,,Account,7ca799cc-1ce2-4fe5-83f5-1341c3c2f57d,11oD30000008PJWIA2,,false,Account
+,7019d891-cb45-468c-870f-5c2b5619f3e5,,Catalog,194759dc-c01f-4323-bf45-d1cfd69b0485,11oD30000008PJXIA2,,false,Catalog
+,7019d891-cb45-468c-870f-5c2b5619f3e5,,Category,0b2f2682-3e32-4542-9362-872d4a8821ed,11oD30000008PJYIA2,,false,Category
+,7019d891-cb45-468c-870f-5c2b5619f3e5,,CategoryProduct,97618d34-2fba-41cb-95bb-7547ca8e2efd,11oD30000008PJZIA2,,false,CategoryProduct
+,7019d891-cb45-468c-870f-5c2b5619f3e5,,PricingProduct,211e538c-a802-4736-8859-33ee97835091,11oD30000008PJaIAM,,false,PricingProduct
+,7019d891-cb45-468c-870f-5c2b5619f3e5,,Test_Node_Catalog_Category_1,d690870e-f645-4c1b-bb50-81a0ff06966f,11oD30000008PJbIAM,,false,Test_Node_Catalog_Category_1
+,7019d891-cb45-468c-870f-5c2b5619f3e5,,Test_Node_Catalog_1,1e98f6f4-2dd5-4b7f-92ce-ddd8a6e42f7e,11oD30000008PJcIAM,,false,Test_Node_Catalog_1
+,7019d891-cb45-468c-870f-5c2b5619f3e5,,Test_Node_Catalog_2,a51e633d-42ba-427c-a577-893180f6da57,11oD30000008PJdIAM,,false,Test_Node_Catalog_2
